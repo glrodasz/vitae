@@ -18,6 +18,9 @@
       cv: true
 - title: Courses
   items:
+    - title: Anthropic Education
+      description: Claude 101
+      date: December 2026
     - title: Platzi
       entries:
         - name: JavaScript Backend Career
