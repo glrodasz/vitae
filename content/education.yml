@@ -19,8 +19,11 @@
 - title: Courses
   items:
     - title: Anthropic Education
-      description: Claude 101
-      date: December 2026
+      entries:
+        - name: Claude with the Anthropic API
+          date: December 2026
+        - name: Claude 101
+          date: December 2026
     - title: Platzi
       entries:
         - name: JavaScript Backend Career

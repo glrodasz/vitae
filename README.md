@@ -147,7 +147,9 @@ I combine deep JavaScript, TypeScript, and React expertise with hands-on AI engi
 
 ### Courses
 
-- **Anthropic Education** — Claude 101 · _December 2026_
+- **Anthropic Education**
+  - Claude with the Anthropic API · _December 2026_
+  - Claude 101 · _December 2026_
 - **Platzi**
   - JavaScript Backend Career · _80 Hours, March 2019_
   - English Career · _80 Hours, March 2019_
