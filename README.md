@@ -148,6 +148,8 @@ I combine deep JavaScript, TypeScript, and React expertise with hands-on AI engi
 ### Courses
 
 - **Anthropic Education**
+  - Claude Code in Action · _December 2026_
+  - Introduction to Model Context Protocol · _December 2026_
   - Claude with the Anthropic API · _December 2026_
   - Claude 101 · _December 2026_
 - **Platzi**
@@ -186,6 +188,7 @@ I combine deep JavaScript, TypeScript, and React expertise with hands-on AI engi
 - **Google Developer Expert** — Web Technologies · _2019 – 2025_
 - **Auth0 Ambassador** — Identity & Security · _2022 – 2024_
 - **Twitch Partner** — Live Coding & Developer Education · _2020 – 2025_
+- **Anthropic** — Claude Certified Architect, Foundations · _December 2026_
 
 ### Speaking
 

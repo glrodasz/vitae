@@ -20,6 +20,10 @@
   items:
     - title: Anthropic Education
       entries:
+        - name: Claude Code in Action
+          date: December 2026
+        - name: Introduction to Model Context Protocol
+          date: December 2026
         - name: Claude with the Anthropic API
           date: December 2026
         - name: Claude 101
