@@ -4,6 +4,10 @@
 
 - title: Recognition
   items:
+    - title: Anthropic
+      description: Claude Certified Architect, Foundations
+      date: December 2026
+      cv: true
     - title: Google Developer Expert
       description: Web Technologies
       date: 2019 – 2025
@@ -15,10 +19,6 @@
     - title: Twitch Partner
       description: Live Coding & Developer Education
       date: 2020 – 2025
-    - title: Anthropic
-      description: Claude Certified Architect, Foundations
-      date: December 2026
-      cv: true
 - title: Speaking
   items:
     - title: "The Language of AI: Probability"
