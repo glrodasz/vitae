@@ -28,7 +28,7 @@ Previously, I built microfrontend platform infrastructure at Klarna (serving 87M
 
 Outside work, I build open-source agents on Google ADK and Gemini, designed so the model proposes and deterministic code decides.
 
-I combine deep JavaScript, TypeScript, and React expertise with hands-on AI engineering (RAG, agents, embeddings) and a strong track record of developer enablement, as a former Google Developer Expert (2019–2025), international conference speaker, and bootcamp instructor who has trained hundreds of developers across Latin America and Europe.
+I combine deep JavaScript, TypeScript, and React expertise with hands-on AI engineering (RAG, agents, embeddings) and a strong track record of developer enablement, as a former Google Developer Expert (2019–2025), international conference speaker, and bootcamp instructor who has trained thousands of developers across Latin America and Europe.
 
 ## Expertise
 
@@ -39,7 +39,7 @@ I combine deep JavaScript, TypeScript, and React expertise with hands-on AI engi
 - React, TypeScript, and Next.js on the frontend; Node.js, Python, and GraphQL on the backend, shipping at scale across Klarna, Auth0, and EQT with microfrontend architectures and design systems.
 
 **Developer Enablement** · _Former Google Developer Expert_
-- Trained hundreds of developers as a bootcamp instructor and online teacher across Latin America and Europe, and shared knowledge at international conferences including DevFest, Nerdearla, and EpicHey!.
+- Trained thousands of developers as a bootcamp instructor and online teacher across Latin America and Europe, and shared knowledge at international conferences including DevFest, Nerdearla, and EpicHey!.
 
 ## Skills
 
@@ -217,6 +217,8 @@ I combine deep JavaScript, TypeScript, and React expertise with hands-on AI engi
   - Hyper Island · _March 2021_
   - The Konferense · _September 2020_
   - Techstars Startup Weekend · _June 2019_
+  - Data Science FEM · _December 2018_
+  - Pioneras Developers · _October 2017_
 - **Community Organizer**
   - CSS Conf Colombia · _April 2021 – December 2023_
   - CSS Community Dev · _June 2018 – December 2023_
@@ -245,6 +247,7 @@ I combine deep JavaScript, TypeScript, and React expertise with hands-on AI engi
   - Modern Web apps with jHipster · _May 2015_
   - Introduction to Spring Security · _April 2015_
   - Spring Core advantages · _January 2015_
+- **Medellín Identidad y Seguridad** — What is OAuth 2.0 · _May 2019_
 - **NodeCo** — In the middle of the middleware · _March 2019_
 - **ReactJS Top** — The future of state management · _March 2019_
 - **Wordpress Medellín** — WooCommerce and React · _October 2018_
