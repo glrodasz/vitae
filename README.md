@@ -213,6 +213,7 @@ I combine deep JavaScript, TypeScript, and React expertise with hands-on AI engi
   - Platzi Master · _November 2020 – September 2022_
   - World Tech Makers · _June 2017 – August 2017_
 - **Mentor**
+  - Stockholm AI Mentorship Program · _March 2026 – July 2026_
   - Women Developer Academy Europe · _October 2021, October 2023_
   - Hyper Island · _March 2021_
   - The Konferense · _September 2020_
