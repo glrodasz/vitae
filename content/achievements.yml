@@ -17,8 +17,8 @@
       date: 2022 – 2024
       cv: true
     - title: Twitch Partner
-      description: Live Coding & Developer Education
-      date: 2020 – 2025
+      description: Live Coding & Developer Education, streaming since 2020
+      date: 2023 – 2025
 - title: Speaking
   items:
     - title: "The Language of AI: Probability"
@@ -70,6 +70,10 @@
           date: September 2020
         - name: Techstars Startup Weekend
           date: June 2019
+        - name: Data Science FEM
+          date: December 2018
+        - name: Pioneras Developers
+          date: October 2017
     - title: Community Organizer
       entries:
         - name: CSS Conf Colombia
@@ -126,6 +130,9 @@
           date: April 2015
         - name: Spring Core advantages
           date: January 2015
+    - title: Medellín Identidad y Seguridad
+      description: What is OAuth 2.0
+      date: May 2019
     - title: NodeCo
       description: In the middle of the middleware
       date: March 2019
