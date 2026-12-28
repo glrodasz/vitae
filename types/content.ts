@@ -77,6 +77,7 @@ export interface EntryContent {
 export interface SectionItemContent {
   title: string;
   badge?: string;
+  note?: string;
   description?: string;
   entries?: EntryContent[];
   date?: string;

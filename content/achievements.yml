@@ -17,7 +17,8 @@
       date: 2022 – 2024
       cv: true
     - title: Twitch Partner
-      description: Live Coding & Developer Education, streaming since 2020
+      note: streaming since 2020
+      description: Live Coding & Developer Education
       date: 2023 – 2025
 - title: Speaking
   items:

@@ -46,6 +46,7 @@ interface ItemProps {
   text?: string | string[][];
   footer?: string;
   badge?: string;
+  note?: string;
   tags?: string[];
   isSameLine?: boolean;
 }
@@ -58,6 +59,7 @@ const Item: React.FC<ItemProps> = ({
   text,
   footer,
   badge,
+  note,
   tags,
   isSameLine
 }) => {
@@ -96,9 +98,10 @@ const Item: React.FC<ItemProps> = ({
             </div>
           )}
           {text && <Paragraphs text={text} />}
-          {footer && (
+          {(footer || note) && (
             <Heading color="secondary" size="xxs" weight="normal">
               {footer}
+              {note && <span className="note">{footer ? " " : ""}({note})</span>}
             </Heading>
           )}
           {!!tags?.length && <Tags items={tags} />}
@@ -130,6 +133,12 @@ const Item: React.FC<ItemProps> = ({
           flex-wrap: wrap;
           align-items: center;
           gap: 4px 8px;
+        }
+
+        .note {
+          color: var(--heading-secondary);
+          font-family: var(--font-mono);
+          font-size: 1.2rem;
         }
 
         .badge {
