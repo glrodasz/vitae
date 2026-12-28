@@ -37,11 +37,16 @@ export interface ResumeRecognitionLine extends ResumeLine {
   entries: ResumeDatedEntry[];
 }
 
+const monthPattern = /\b(January|February|March|April|June|July|August|September|October|November|December)\b/g;
+
+/** Shortens month names to three letters ("August 2021" → "Aug 2021") so right-aligned dates line up. */
+const shortMonths = (text: string) => text.replace(monthPattern, (month) => month.slice(0, 3));
+
 const withoutTrailingPeriod = (text: string) => text.replace(/\.$/, "");
 
 const formatEntries = (text: string | string[][]) =>
   Array.isArray(text)
-    ? text.map(([title, date]) => `${title} (${date})`).join(", ")
+    ? text.map(([title, date]) => `${title} (${shortMonths(date)})`).join(", ")
     : text;
 
 export const resumeProfile = profile;
@@ -52,7 +57,7 @@ export const resumeExperience: ResumeExperience[] = careers.map((career) => ({
   company: career.company,
   tagline: career.tagline,
   role: withoutTrailingPeriod(career.functions),
-  dates: `${career.startDate} – ${career.endDate ?? "Present"}`,
+  dates: shortMonths(`${career.startDate} – ${career.endDate ?? "Present"}`),
   bullets: career.achievements
     .map((achievement) => achievement.resume)
     .filter((bullet): bullet is string => Boolean(bullet)),
@@ -79,7 +84,7 @@ export const resumeEducation: ResumeLine[] = knowledge
   .map((item) => ({
     label: item.badge ? `${item.title} (${item.badge.toLowerCase()})` : item.title,
     text: formatEntries(item.text),
-    meta: item.footer,
+    meta: item.footer && shortMonths(item.footer),
   }));
 
 export const resumeRecognition: ResumeRecognitionLine[] = achievements
@@ -88,9 +93,9 @@ export const resumeRecognition: ResumeRecognitionLine[] = achievements
   .map((item) => ({
     label: item.title,
     text: item.footer
-      ? `${formatEntries(item.text)} (${item.footer})`
+      ? `${formatEntries(item.text)} (${shortMonths(item.footer)})`
       : formatEntries(item.text),
     entries: Array.isArray(item.text)
-      ? item.text.map(([name, date]) => ({ name, date }))
-      : [{ name: item.text, date: item.footer }],
+      ? item.text.map(([name, date]) => ({ name, date: shortMonths(date) }))
+      : [{ name: item.text, date: item.footer && shortMonths(item.footer) }],
   }));
