@@ -11,7 +11,7 @@ Senior Forward Deployed Engineer with 14 years of experience building production
 ## Experience
 
 ### EQT Group — Senior Forward Deployed Engineer
-_Global investment organization, €350B+ in assets_ · August 2021 – Present
+_Global investment organization, €350B+ in assets_ · Aug 2021 – Present
 
 - Take the investment team's hackathon prototypes to production: agentic screening of add-on M&A targets and an earnings-call screener, delivered as reusable agent skills over MCP data connectors.
 - Contributed to the internal platform for AI agents (model gateway, agent identity, MCP layer); defined its adoption funnel metrics and built the usage dashboard.
@@ -19,23 +19,23 @@ _Global investment organization, €350B+ in assets_ · August 2021 – Present
 - Established the foundations of a shared Design System with component scaffolding and automated testing across internal products.
 
 ### Klarna — Engineer (Foundations team)
-_Global fintech serving 87M+ consumers_ · September 2019 – August 2021
+_Global fintech serving 87M+ consumers_ · Sep 2019 – Aug 2021
 
 - Designed and maintained 20+ shared microfrontend UI packages consumed by 5+ product teams across checkout, payments and consumer products.
 - Moved the team from 5–10 scattered micro-deployments to a daily deployment cadence with on-demand hotfixes.
 
 ### Auth0 — Engineer
-_Cloud identity platform, now part of Okta_ · October 2016 – September 2019
+_Cloud identity platform, now part of Okta_ · Oct 2016 – Sep 2019
 
 - Developed internal products powering platform operations (React, Redux, Hapi.js, MongoDB); introduced Storybook and snapshot testing to prevent regressions.
 
 ### Huge — Web Engineer
-_Global digital agency for Fortune 500 brands_ · May 2015 – October 2016
+_Global digital agency for Fortune 500 brands_ · May 2015 – Oct 2016
 
 - Built a cross-browser, cross-device fintech web app with React and Redux, and led frontend on a performance-critical mobile web app.
 
 ### Komet Sales — Full-stack Developer
-_SaaS platform for the floral industry_ · August 2012 – May 2015
+_SaaS platform for the floral industry_ · Aug 2012 – May 2015
 
 - Delivered corporate projects in Java (Spring, Hibernate) and MySQL, and led the definition of the frontend architecture.
 - Drove the migration from SVN to Git and the adoption of Scrum.
@@ -60,14 +60,14 @@ _SaaS platform for the floral industry_ · August 2012 – May 2015
 
 ## Education
 
-- **UX Designer Upskill**, Hyper Island (October 2023 – May 2024)
-- **Systems engineering (undergraduate)**, Universidad Nacional de Colombia (January 2007 – January 2010)
+- **UX Designer Upskill**, Hyper Island (Oct 2023 – May 2024)
+- **Systems engineering (undergraduate)**, Universidad Nacional de Colombia (Jan 2007 – Jan 2010)
 
 ## Recognition & speaking
 
-- **Anthropic:** Claude Certified Architect, Foundations (December 2026)
+- **Anthropic:** Claude Certified Architect, Foundations (Dec 2026)
 - **Google Developer Expert:** Web Technologies (2019 – 2025)
 - **Auth0 Ambassador:** Identity & Security (2022 – 2024)
-- **The Language of AI: Probability:** DevFest Ourense (November 2025), DevFest Mediterranean (December 2025)
-- **WebAuthn & Passkeys: The Future of Authentication:** DevFest Singapore, EpicHey! (November 2023), DevFest Zagreb (October 2023)
-- **Bootcamp Instructor:** Código Facilito (October 2022, February 2023, March 2024), Undefined Academy (March 2023 – October 2023), Platzi Master (November 2020 – September 2022), World Tech Makers (June 2017 – August 2017)
+- **The Language of AI: Probability:** DevFest Ourense (Nov 2025), DevFest Mediterranean (Dec 2025)
+- **WebAuthn & Passkeys: The Future of Authentication:** DevFest Singapore, EpicHey! (Nov 2023), DevFest Zagreb (Oct 2023)
+- **Bootcamp Instructor:** Código Facilito (Oct 2022, Feb 2023, Mar 2024), Undefined Academy (Mar 2023 – Oct 2023), Platzi Master (Nov 2020 – Sep 2022), World Tech Makers (Jun 2017 – Aug 2017)

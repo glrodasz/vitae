@@ -59,11 +59,14 @@ const ResumeList: React.FC<ResumeListProps> = ({ items, labelWidth = "30%" }) =>
 
         /* One event per line, like the Bootcamp Instructor rows. */
         .resume-list-entry {
-          display: block;
+          display: flex;
+          justify-content: space-between;
+          align-items: baseline;
+          gap: 12pt;
         }
 
         .resume-list-date {
-          margin-left: 4pt;
+          flex-shrink: 0;
           font-family: var(--font-mono);
           font-size: 8pt;
           color: var(--resume-muted);
