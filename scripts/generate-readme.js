@@ -241,8 +241,7 @@ function formatSectionItems(lines, items) {
       addLine(lines, `- **${title}**${date}`);
       item.text.forEach(([name, detail]) => addLine(lines, `  - ${name} · _${detail}_`));
     } else {
-      const note = item.note ? `${item.note}. ` : "";
-      addLine(lines, `- **${title}** — ${note}${item.text}${date}`);
+      addLine(lines, `- **${title}** — ${item.text}${date}${item.note ? ` (${item.note})` : ""}`);
     }
   });
   addLine(lines);

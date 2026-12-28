@@ -97,11 +97,11 @@ const Item: React.FC<ItemProps> = ({
               <span className="badge">{badge}</span>
             </div>
           )}
-          {note && <span className="note">{note}</span>}
           {text && <Paragraphs text={text} />}
-          {footer && (
+          {(footer || note) && (
             <Heading color="secondary" size="xxs" weight="normal">
               {footer}
+              {note && <span className="note">{footer ? " " : ""}({note})</span>}
             </Heading>
           )}
           {!!tags?.length && <Tags items={tags} />}
@@ -139,7 +139,6 @@ const Item: React.FC<ItemProps> = ({
           color: var(--heading-secondary);
           font-family: var(--font-mono);
           font-size: 1.2rem;
-          line-height: 1.4;
         }
 
         .badge {

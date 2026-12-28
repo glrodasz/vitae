@@ -49,7 +49,7 @@ export interface KnowledgeItem {
   title: string;
   /** Short qualifier shown as a tag next to the title, e.g. "Undergraduate". */
   badge?: string;
-  /** Short remark shown under the title in mono, e.g. "Streaming since 2020". */
+  /** Short remark shown in mono, in parentheses after the date, e.g. "streaming since 2020". */
   note?: string;
   text: string | string[][];
   footer?: string;
@@ -64,7 +64,7 @@ export interface KnowledgeSection {
 
 export interface AchievementItem {
   title: string;
-  /** Short remark shown under the title in mono, e.g. "Streaming since 2020". */
+  /** Short remark shown in mono, in parentheses after the date, e.g. "streaming since 2020". */
   note?: string;
   text: string | string[][];
   footer?: string;
