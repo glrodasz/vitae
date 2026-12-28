@@ -12,6 +12,7 @@ export const toSections = (sections: SectionContent[]) =>
     items: section.items.map((item) => ({
       title: item.title,
       ...(item.badge !== undefined && { badge: item.badge }),
+      ...(item.note !== undefined && { note: item.note }),
       text: item.entries
         ? item.entries.map((entry) => [entry.name, entry.date])
         : (item.description as string),

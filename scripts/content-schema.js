@@ -32,6 +32,7 @@ const sectionItem = object(
   {
     title: string,
     "badge?": string,
+    "note?": string,
     "description?": string,
     "entries?": list(entry),
     "date?": string,
